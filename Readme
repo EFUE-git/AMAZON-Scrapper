@@ -1,0 +1,66 @@
+# 📘 Amazon Books Scraper (Multithreaded)
+
+A high-performance Python scraper that extracts book metadata from Amazon’s Books category using `requests`, `BeautifulSoup`, and multithreading.  
+The script iterates through Amazon search result pages, scrapes product URLs, and then fetches detailed book information in parallel for maximum efficiency.
+
+## 🚀 Features
+
+- Scrapes multiple Amazon search pages automatically  
+- Extracts detailed metadata from each book:
+  - Title  
+  - Author  
+  - Publisher  
+  - Publication Date  
+  - ISBN-10  
+  - ISBN-13  
+  - ASIN  
+  - Product URL  
+- Multithreaded scraping using `ThreadPoolExecutor`  
+- Automatic text cleaning  
+- Saves results into a structured CSV file  
+- Custom headers & cookies for more reliable scraping  
+
+## 📦 Installation
+
+```bash
+pip install requests beautifulsoup4 lxml
+```
+
+## ▶️ Usage
+
+```bash
+python amazon_scraper.py
+```
+
+## 📁 Output
+
+All extracted records are saved in:
+
+```
+amazon_books_thread.csv
+```
+
+## 🛠 How It Works
+
+1. Scrapes Amazon search result pages  
+2. Extracts product URLs  
+3. Scrapes each product page in threads  
+4. Parses metadata with BeautifulSoup  
+5. Saves output to CSV  
+
+## 🛡 Important Notes
+
+- Amazon may block scrapers; update cookies/headers as needed  
+- Use responsibly and follow Amazon's Terms of Service  
+
+## ❗ Disclaimer
+
+Educational purposes only. Scraping Amazon may violate their ToS.
+
+## 🤝 Contributing
+
+Open an issue or submit a pull request.
+
+## ⭐ Support
+
+If this project helps you, please ⭐ the repository!
